@@ -1,6 +1,6 @@
-# Chu Tsz Ming (Ming) 
+# Tenor & Developer
 
-### 🚀 Full-Stack Developer & UI/UX Designer | 🎵 Tenor Vocalist & Composer
+## CHU TSZ MING
 
 [https://chutm.github.io/](https://chutm.github.io/)
 
@@ -8,7 +8,7 @@ a Hong Kong-based developer, designer, and classical musician. I bridge the gap 
 
 ---
 
-## 🛠️ Technical & Creative Toolbelt
+## Skills Overview
 
 | Domain | Technologies & Skills |
 | :--- | :--- |
@@ -21,7 +21,7 @@ a Hong Kong-based developer, designer, and classical musician. I bridge the gap 
 
 ---
 
-## 🎵 Classical Music Portfolio & Credentials
+## Classical Music
 
 ### **Vocal & Choral Highlights**
 * **Vocal Soloist | HKYSB Annual Concert:** Selected to perform *The Nine* at the prestigious Hong Kong City Hall.
@@ -36,7 +36,7 @@ a Hong Kong-based developer, designer, and classical musician. I bridge the gap 
 
 ---
 
-## 🚀 Featured Tech Projects
+## Tech Projects
 
 ### **MoodLab (JA Company Programme)**
 * *Software Engineer, Product Engineer, Designer & 3D Artist*
@@ -53,7 +53,7 @@ a Hong Kong-based developer, designer, and classical musician. I bridge the gap 
 
 ---
 
-## 🏆 Selected Awards & Achievements
+## Awards & Achievements
 
 ### **Vocal Performance**
 * 🥇 **Winner** – 77th Hong Kong Schools Music Festival (Tenor Vocal Solo, 19 Years or Under) | *2025*
